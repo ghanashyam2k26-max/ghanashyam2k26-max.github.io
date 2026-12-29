@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ghanashyam R K P, AI engineer</title>
+<meta name="description" content="AI engineer in Singapore. MTech in AI Systems at NUS after four years of software at Fastenal. Projects in LLM agents, knowledge graphs and audio models, with the numbers behind them.">
+<link rel="canonical" href="https://ghanashyam2k26-max.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Ghanashyam R K P, AI engineer">
+<meta property="og:description" content="I build AI that shows its receipts. Projects in LLM agents, knowledge graphs and audio models, with the numbers behind them.">
+<meta property="og:url" content="https://ghanashyam2k26-max.github.io/">
+<meta property="og:image" content="https://ghanashyam2k26-max.github.io/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="bricolage.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#projects">Skip to projects</a>
+<header class="wrap">
+  <a class="name" href="#top">Ghanashyam R K P</a>
+  <nav aria-label="Sections"><a href="#projects">Projects</a><a href="#work">Work</a><a href="#research">Research</a><a href="#contact">Contact</a></nav>
+</header>
+
+<main id="top">
+<div class="wrap hero">
+  <div>
+    <h1>I build AI that shows its <mark>receipts</mark></h1>
+    <p class="lead">I’m an AI engineer in Singapore, doing an MTech in AI Systems at NUS after four years of software at Fastenal. I like it when you can check how a system got its answer, so each project below comes with its numbers.</p>
+    <p class="acts"><a class="btn" href="#projects">See the projects</a><a class="btn alt" href="https://www.linkedin.com/in/gsrkp15">LinkedIn</a><a class="btn alt" href="https://github.com/gshyam-diff">GitHub</a></p>
+  </div>
+  <div class="receipt slip"><div class="paper">
+    <p class="shop">Ghanashyam R K P</p>
+    <p class="sub">AI engineer, Singapore</p>
+    <dl>
+      <div><dt>Software at Fastenal</dt><dd>4 years</dd></div>
+      <div><dt>AI Systems at NUS</dt><dd>to Oct 2027</dd></div>
+      <div><dt>Led a team of 4 on</dt><dd>OptEV+</dd></div>
+      <div><dt>Fine-tuned for sound</dt><dd>BEATs</dd></div>
+      <div><dt>Robot weld points</dt><dd>83</dd></div>
+    </dl>
+    <dl class="total"><div><dt>Internship</dt><dd><mark>Mar to Aug 2027</mark></dd></div></dl>
+    <svg class="code" viewBox="0 0 300 56" preserveAspectRatio="none" aria-hidden="true" id="code"></svg>
+    <p class="fine">Full time, Singapore</p>
+  </div></div>
+</div>
+
+<section id="projects" class="wrap">
+  <h2>Projects, itemised</h2>
+  <div class="grid">
+    <article class="receipt wide"><div class="paper split">
+      <div>
+        <h3>OptEV+</h3>
+        <p class="role">Team lead, team of 4. NUS, Sep to Oct 2026</p>
+        <p>Where should Singapore’s next EV chargers go? OptEV+ turns government data into a plan that fits the budget, and explains every site it picks or rejects.</p>
+        <p>My part was the knowledge graph and the layer that explains each decision. It finds the facts in Neo4j, a language model writes the answer, and code checks every number and source. If the evidence isn’t there, it refuses to answer.</p>
+        <dl>
+          <div><dt>Government datasets</dt><dd>14</dd></div>
+          <div><dt>Charger readings</dt><dd>3.83 million</dd></div>
+          <div><dt>Possible sites checked</dt><dd>2,967</dd></div>
+          <div><dt>Answers with sources</dt><dd>20 of 20</dd></div>
+          <div><dt>Claims without evidence</dt><dd>0</dd></div>
+        </dl>
+      </div>
+      <div>
+        <figure>
+          <img src="optev-evidence.webp" width="1200" height="786" loading="lazy" alt="A graph from the OptEV+ app. One car park in Ang Mo Kio is linked to the decision to accept it, the checks it passed and the government documents behind them.">
+          <figcaption>From the app. “Why was Blk 613A Ang Mo Kio Avenue 4 chosen?” Each dot is a fact the answer used, and the purple ones are its sources.</figcaption>
+        </figure>
+        <dl class="total"><div><dt>Test questions right</dt><dd><mark>19 of 20</mark></dd></div></dl>
+        <p class="fine">Built with Neo4j, LangGraph, Python, Postgres and Streamlit</p>
+        <p class="links"><a href="https://github.com/optevplus/optevplus">Code</a><a href="https://www.youtube.com/watch?v=2atUOPq3n2Q">Demo video</a><a href="https://www.youtube.com/watch?v=7wgoAPGlWjc">How it works</a></p>
+      </div>
+    </div></article>
+    <article class="receipt wide"><div class="paper split">
+      <div>
+        <h3>Fiduciary</h3>
+        <p class="role">Personal project, in progress. Dec 2026 to now</p>
+        <p>A bank helpline for people who have just been scammed. AI agents take the voice call and freeze the account once the caller agrees, and a guard checks every action before it runs.</p>
+        <p>The callers can also show a photo of a bill or a scam message. The agents never act on what the message says.</p>
+        <p class="fine">A prototype on my own machine. No real callers have tried it yet.</p>
+      </div>
+      <div>
+        <dl class="first">
+          <div><dt>Spoken amounts heard right</dt><dd>106 of 113</dd></div>
+          <div><dt>With people talking behind</dt><dd>86 of 113</dd></div>
+          <div><dt>Attacks that worked, protection off</dt><dd>64 of 144</dd></div>
+        </dl>
+        <dl class="total"><div><dt>Protection on</dt><dd><mark>0 of 144</mark></dd></div></dl>
+        <p class="fine">Attacks from AgentDojo, a public test for AI agents</p>
+      </div>
+    </div></article>
+    <article class="receipt"><div class="paper">
+      <h3>AValidate</h3>
+      <p class="role">Audio ML lead, team of 3. NUS, Sep to Oct 2026</p>
+      <figure class="flush"><img src="spectrogram.webp" width="1200" height="300" loading="lazy" alt="A spectrogram, which is sound drawn as a picture"><figcaption>Ten seconds of sound, the way the model gets it</figcaption></figure>
+      <p>Does the sound in a video belong to the picture? I built the audio side. It listens to a ten-second clip and names what it hears in every second. I fine-tuned BEATs, an audio transformer, with LoRA in PyTorch.</p>
+      <dl class="bars">
+        <div style="--w:72.89%"><dt>Small CNN, my baseline</dt><dd>72.89%</dd></div>
+        <div style="--w:80.1%"><dt>BEATs, frozen</dt><dd>80.10%</dd></div>
+        <div class="void"><dt><s>BEATs, another version</s></dt><dd><s>88.31%</s></dd><p>Left out. It may have seen the test clips in training.</p></div>
+      </dl>
+      <dl class="total"><div><dt>BEATs with LoRA</dt><dd><mark>81.84%</mark></dd></div></dl>
+      <p class="fine">Clips named correctly, out of 402 in the AVE test set</p>
+      <p class="links"><a href="https://github.com/NUS-AIS-GCs/Audio-Video-Confidence">Code</a><a href="https://www.youtube.com/watch?v=2_Hi2w5IPbE">Demo video</a></p>
+    </div></article>
+    <article class="receipt"><div class="paper">
+      <h3>Free Food For All donor app</h3>
+      <p class="role">Volunteer, systems lead, team of 4. AI Impact Sprint, Oct 2026</p>
+      <figure class="flush pic"><img src="fffa-draft.webp" width="1100" height="677" loading="lazy" alt="The app’s drafting screen with a thank-you message and buttons to approve, regenerate or discard it"><figcaption>The drafting screen, with a made-up donor</figcaption></figure>
+      <p>Free Food For All is a charity in Singapore. In three weeks we built a demo that keeps its donors in one place and shows how Gemini could draft the follow-up messages.</p>
+      <p>I did the database, the APIs and the drafting screen, in TypeScript, Express and Postgres.</p>
+      <dl>
+        <div><dt>Stage</dt><dd>Demo</dd></div>
+        <div><dt>Donor data used</dt><dd>Made up</dd></div>
+      </dl>
+      <dl class="total"><div><dt>Messages approved by</dt><dd><mark>Staff</mark></dd></div></dl>
+      <p class="links"><a href="https://github.com/LeanneLee97/FFFA-Donor-Management-System">Code</a></p>
+    </div></article>
+  </div>
+</section>
+
+<section id="work" class="ink">
+  <div class="wrap workgrid">
+    <div>
+      <h2>Four years at Fastenal</h2>
+      <p>Fastenal is an industrial supply distributor. I built the web applications that keep its customer, location and catalog data in one place, so the rest of the business can use it.</p>
+      <ol class="steps">
+        <li><b>IT Trainee</b><span>Jan to May 2022</span></li>
+        <li><b>Developer</b><span>Jul 2022 to Mar 2025</span></li>
+        <li><b>IT Software Engineer</b><span>Mar 2025 to Jul 2026</span></li>
+      </ol>
+    </div>
+    <div class="facts">
+      <div><strong>3,000+</strong><p>store locations kept in sync on Google, Apple and Bing Maps, with event-driven integrations on Azure Functions</p></div>
+      <div><strong>1 month</strong><p>to deliver the screens of a large app instead of 5, after I set up a way to turn Figma designs into Angular with GitHub Copilot</p></div>
+      <div><strong>3</strong><p>master data applications in ASP.NET Core, Angular, Neo4j and SQL Server: Customer, Location and Catalog</p></div>
+      <div><strong>4</strong><p>interns and a new team lead mentored through onboarding and code reviews</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="research" class="wrap">
+  <h2>Research internships</h2>
+  <div class="grid">
+    <article class="receipt wide"><div class="paper">
+      <div class="split">
+        <div>
+          <h3>Turn the part, not the robot</h3>
+          <p class="role">MITACS Globalink research intern, University of Manitoba (remote), Jul to Sep 2021</p>
+          <p>An auger is a shaft with a spiral blade, like a giant screw. A robot arm can’t follow the weld around it, because part of the weld is always under the shaft. So we turn the auger, and the arm only has to move in a straight line.</p>
+          <p>Turning the part was my professor’s idea, and a teammate did the scan and found the weld line. I worked out the angle for each point, coded it in Python and ran the motion with MoveIt in Gazebo.</p>
+        </div>
+        <div class="weld">
+          <svg viewBox="0 0 600 190" id="weld" role="img" aria-label="83 weld points seen from above. With the auger still they swing from side to side. With the auger turning they sit on one straight line."></svg>
+          <p class="weldbar"><button type="button" class="btn" id="turn" aria-pressed="false">Turn the auger</button><span id="weldnote" role="status">Auger still. The arm has to swing side to side.</span></p>
+          <p class="fine">The 83 weld points from my project, seen from above. The pale ones are under the shaft.</p>
+        </div>
+      </div>
+      <div class="clips">
+        <figure><video src="weld-rviz.mp4" poster="weld-rviz.jpg" width="1200" height="812" muted loop playsinline preload="none"></video><figcaption>The weld line turns while the arm slides along it</figcaption></figure>
+        <figure><video src="weld-gazebo.mp4" poster="weld-gazebo.jpg" width="1200" height="812" muted loop playsinline preload="none"></video><figcaption>The same run in Gazebo, a physics simulator</figcaption></figure>
+      </div>
+      <div class="clipbar"><button type="button" class="plain" id="clips">Play the clips</button><p class="fine">In simulation only, not on a real robot</p><p class="links"><a href="https://github.com/gshyam-diff/MITACS_Globalink_Research_Internship_2021_Ghanashyam">Code and report</a></p></div>
+    </div></article>
+    <article class="receipt wide"><div class="paper split">
+      <div>
+        <h3>Captions for photos</h3>
+        <p class="role">Trainee and AI intern, IIT Kanpur (remote), Apr to Jul 2020</p>
+        <p>A model that looks at a photo and writes a sentence about it, based on the paper Show, Attend and Tell. It uses visual attention, so it looks at a different part of the photo for each word.</p>
+        <p class="links"><a href="https://github.com/gshyam-diff/Automatic_Caption_Generation_Images">Code and report</a></p>
+      </div>
+      <dl>
+        <div><dt>Reads the photo</dt><dd>CNN</dd></div>
+        <div><dt>Writes the words</dt><dd>GRU</dd></div>
+        <div><dt>Built in</dt><dd>TensorFlow</dd></div>
+        <div><dt>Scored with</dt><dd>BLEU</dd></div>
+      </dl>
+    </div></article>
+  </div>
+</section>
+
+<section class="wrap two">
+  <div>
+    <h2>Study</h2>
+    <ul class="list">
+      <li><b>MTech in AI Systems</b><span>National University of Singapore, Aug 2026 to Oct 2027 (expected)</span></li>
+      <li><b>Executive PG Diploma in AI and ML</b><span>IIIT Bangalore, in progress</span></li>
+      <li><b>BTech in Computer Science</b><span>Manipal Institute of Technology, 2018 to 2022</span></li>
+    </ul>
+  </div>
+  <div>
+    <h2>Tools I use</h2>
+    <ul class="list">
+      <li><b>LLMs and agents</b><span>LangGraph, LangChain, RAG, knowledge graphs, LLM evaluation</span></li>
+      <li><b>Audio and ML</b><span>PyTorch, TensorFlow, BEATs, LoRA, Weights &amp; Biases</span></li>
+      <li><b>Software</b><span>Python, TypeScript, C#, SQL, Angular, ASP.NET Core, Express</span></li>
+      <li><b>Cloud and data</b><span>Azure Functions, Docker, Terraform, CI/CD, Neo4j, Postgres, SQL Server</span></li>
+    </ul>
+  </div>
+</section>
+</main>
+
+<footer id="contact">
+  <div class="wrap">
+    <div><h2>Looking for an AI intern for March to August 2027?</h2><p>I’m free full time, in Singapore. LinkedIn is the quickest way to reach me.</p></div>
+    <p class="acts"><a class="btn" href="https://www.linkedin.com/in/gsrkp15">Message me on LinkedIn</a><a class="btn alt" href="https://github.com/gshyam-diff">GitHub</a></p>
+  </div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
